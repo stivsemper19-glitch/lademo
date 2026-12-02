@@ -1,0 +1,49 @@
+feature,area,priority,original,clone,notes
+Catálogo con árbol de categorías de 2-3 niveles,catálogo,must,yes,no,S02 S03
+Listado de productos con precio o rango y paginación,catálogo,must,yes,no,S03
+Ficha de producto con galería y tabla de características,producto,must,yes,no,S05
+Variantes por color (swatches) y talla,producto,must,yes,no,S05
+Modo Comprar liso,producto,must,yes,no,F02
+Modo Personalizar con tu diseño,personalizador,must,yes,no,S05b F01
+Subir diseño PNG (arrastrar o elegir; límite de tamaño),personalizador,must,yes,no,PNG transparente hasta 25 MB
+Lienzo por cara (frente/espalda) con área de impresión en cm,personalizador,must,yes,no,S05b
+Ajustar / llenar / centrar / escalar el diseño,personalizador,must,yes,no,S05b
+Vista previa del diseño sobre el producto,personalizador,must,yes,no,"Ver cómo queda"
+Elegir posición de impresión con precio desde,personalizador,must,yes,no,frente y espalda / frente centro / pecho izquierdo
+Precio de impresión por tramos de cantidad,precios,must,yes,no,1/10/50/100 uds
+Reparto de cantidad por tallas con validación,personalizador,must,yes,no,contador N / total
+Resumen de precio en vivo con lista de lo que falta,personalizador,must,yes,no,botón desactivado hasta completar
+Carrito con línea personalizada (diseños + tallas),carrito,must,yes,no,S08
+Carrito lateral (drawer) con contador,carrito,must,yes,no,S07
+Checkout con datos de envío y facturación,checkout,must,yes,no,no visto; inferido de WooCommerce
+Pago con tarjeta (Stripe),checkout,must,yes,no,"Pago seguro con Stripe"
+Email de confirmación de pedido,notificaciones,must,yes,no,inferido
+Panel de admin: productos / pedidos / archivos de diseño,admin,must,yes,no,inferido; el taller necesita descargar los PNG
+Búsqueda de productos,catálogo,should,yes,no,S04
+Filtro por marca,catálogo,should,yes,no,?filter_marca=
+Hub del personalizador por tipo de producto,personalizador,should,yes,no,S06
+Cuenta de cliente (acceso y pedidos),cuenta,should,yes,no,S10
+Compra como invitado,checkout,should,yes,no,no confirmado
+Envío gratis a partir de un importe,envíos,should,yes,no,300 €
+Botón de WhatsApp con mensaje prellenado,contacto,should,yes,no,F03
+Pedir presupuesto (banners / rotulación),contacto,should,yes,no,vía WhatsApp; mejor un formulario con adjunto
+Valoraciones de producto,producto,should,yes,no,formulario en S05
+Productos relacionados,producto,should,yes,no,"También te puede interesar"
+Preguntas frecuentes en acordeón,contenido,should,yes,no,S11
+Páginas legales (aviso legal / privacidad / cookies / accesibilidad),legal,should,yes,no,obligatorias en España
+Banner de cookies y consentimiento,legal,should,yes,no,
+Diseño adaptable a móvil,general,should,yes,no,capturas -movil
+Cupones de descuento,precios,should,yes,no,premios de la ruleta
+Ruleta de descuento con captura de email,marketing,could,yes,no,S14
+Recordatorio de carrito abandonado,marketing,could,yes,no,casilla de la ruleta
+Widget de reseñas de Google,marketing,could,yes,no,tercero (Trustindex)
+Descuento por compra al por mayor (20 %),precios,could,yes,no,banner en S06
+Repetir un pedido anterior,cuenta,could,yes,no,mencionado en la FAQ
+Servicio de diseño gráfico bajo pedido,servicios,could,yes,no,FAQ
+Prueba digital para aprobar antes de producir,servicios,could,yes,no,FAQ
+Métodos de impresión (vinilo / serigrafía / bordado / sublimación) como opción y no como producto,personalizador,could,yes,no,mejora: el original los lista como productos
+Redes sociales (Instagram / TikTok) en el pie,contenido,could,yes,no,
+Catálogo y fotos de los proveedores del original,catálogo,skip,yes,skip,vienen de feeds de mayoristas; necesitas tus propios acuerdos y feeds
+Textos / logo / fotos / marca del original,marca,skip,yes,skip,son suyos; usa contenido propio
+Sus reseñas y sus datos de clientes,marketing,skip,yes,skip,son suyos
+Producción / rotulación e instalación en su taller,servicios,skip,yes,skip,es un servicio físico local
